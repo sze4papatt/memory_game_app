@@ -1,0 +1,30 @@
+Projekt neve: Memory Game App
+
+Készítette: Pap Attila
+
+Leírás:
+Ez a program egy memóriajáték Flutterben, Dart nyelven megvalósítva.
+A játék háromféle módban használható:
+- 1 játékos
+- 2 játékos
+- játék a gép ellen
+
+A játékban a cél az azonos kártyapárok megtalálása.
+A program kezeli a pontszámokat, a lépéseket, valamint egyjátékos módban az időkorlátot is.
+
+Funkciók:
+- főmenü
+- nehézségi szintek
+- 1 játékos mód
+- 2 játékos mód
+- gép elleni mód
+- eredmény képernyő
+- újraindítás
+- menübe visszatérés
+
+Technológiák:
+- Flutter
+- Dart
+
+Fő fájl:
+- lib/main.dart
